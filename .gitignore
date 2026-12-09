@@ -1,11 +1,8 @@
-# large or derived data: pems_d4.parquet is distributed as a GitHub release asset
+# pems_d4.parquet is distributed as a release asset; large derived files are regenerated
 data/processed/*.parquet
-data/raw/*.xml
-data/raw/PEMS-BAY.csv
-data/processed/pems_d4_wx3.parquet
-*.duckdb
-.ipynb_checkpoints/
+*.npz
+*.log
 __pycache__/
+.ipynb_checkpoints/
 .venv/
 .DS_Store
-*.npz
